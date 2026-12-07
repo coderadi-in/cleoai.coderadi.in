@@ -11,12 +11,17 @@
     <link rel="stylesheet" href="styles/index.css">
 </head>
 <body>
+    <header class="header dark-theme">
+        <div class="page-progress"></div>
+    </header>
+
     <main class="main" id="main">
         <section class="hero dark-theme h-screen" id="hero">
             <section class="section p-48 pv-auto column h-en gap-24">
                 <div class="head column gap-4">
-                    <span class="text uppercase">Customer FAQ. Order placement. Appointment booking. One link</span>
-                    <h1 class="h1 fs-64">That does it all</h1>
+                    <p><span class="text uppercase fs-20" id="mainFeatures"></span></p>
+                    <span class="text uppercase">One link that</span>
+                    <h1 class="h1 fs-96 capitalize">Does it all</h1>
                 </div>
 
                 <div class="body res-row gap-12">
@@ -25,16 +30,16 @@
                         <span class="symbol">arrow_outward</span>
                     </a>
                     
-                    <a href="#" class="link btn icon-ot animated-btn inv rounded-16 ph-24 pv-16">
-                        <span class="symbol">support_agent</span>
-                        <span class="text">Enquire</span>
+                    <a href="#try" class="link btn icon-ot animated-btn rounded-16 ph-24 pv-16">
+                        <span class="text">Try Out</span>
+                        <span class="symbol">keyboard_arrow_down</span>
                     </a>
                 </div>
             </section>
         </section>
 
         <section class="flow h-screen" id="flow">
-            <section class="section p-48">
+            <section class="section unobserved p-48">
                 <div class="section-content p-16 rounded-16 bg-card column h-en h-full">
                     <div class="image-container"></div>
                     <div class="phase-container mh-auto row h-center gap-32">
@@ -52,18 +57,140 @@
                 <div class="section section-content h-full p-48 rounded-16 grid rows-2 fx-shadow">
                     <div class="stage stage-before column gap-12 dark-theme">
                         <span class="mini uppercase text-muted fw-500">Before</span>
+                        <h1 class="h1">Manual Handling</h1>
+
+                        <div class="res-row gap-12">
+                            <span class="text pv-12 ph-16 fl rounded-16">Low responsiveness</span>
+                            <span class="text pv-12 ph-16 fl rounded-16">Time consumption</span>
+                            <span class="text pv-12 ph-16 fl rounded-16">Low customer satisfaction</span>
+                        </div>
                     </div>
                     
                     <div class="stage stage-after column h-en gap-12 text-right">
                         <span class="mini uppercase text-muted fw-500">After</span>
+                        <h1 class="h1">Automatic Booking</h1>
+
+                        <div class="res-row h-en gap-12">
+                            <span class="text pv-12 ph-16 fl rounded-16">High responsiveness</span>
+                            <span class="text pv-12 ph-16 fl rounded-16">0 Time consumption</span>
+                            <span class="text pv-12 ph-16 fl rounded-16">High customer satisfaction</span>
+                        </div>
                     </div>
                 </div>
             </section>
         </section>
+
+        <section class="language dark-theme" id="language">
+            <section class="section p-48 column gap-32 v-center">
+                <div class="head column center gap-4 text-center">
+                    <h1 class="h1">Conversation, Uninterrupted.</h1>
+                    <p class="para">Cleo supports all 22 official languages of India.</p>
+                </div>
+
+                <div class="body grid gap-16 w-full">
+                    <span class="text text-center pv-16 ph-24 rounded-16 border">Assamese</span>
+                    <span class="text text-center pv-16 ph-24 rounded-16 border">Bengali</span>
+                    <span class="text text-center pv-16 ph-24 rounded-16 border">Gujarati</span>
+                    <span class="text text-center pv-16 ph-24 rounded-16 border">Hindi</span>
+                    <span class="text text-center pv-16 ph-24 rounded-16 border">Kannada</span>
+                    <span class="text text-center pv-16 ph-24 rounded-16 border">Kashmiri</span>
+                    <span class="text text-center pv-16 ph-24 rounded-16 border">Malayalam</span>
+                    <span class="text text-center pv-16 ph-24 rounded-16 border">Marathi</span>
+                    <span class="text text-center pv-16 ph-24 rounded-16 border">Odia</span>
+                    <span class="text text-center pv-16 ph-24 rounded-16 border">Punjabi</span>
+                    <span class="text text-center pv-16 ph-24 rounded-16 border">Sanskrit</span>
+                    <span class="text text-center pv-16 ph-24 rounded-16 border">Tamil</span>
+                    <span class="text text-center pv-16 ph-24 rounded-16 border">Telugu</span>
+                    <span class="text text-center pv-16 ph-24 rounded-16 border">Urdu</span>
+                    <span class="text text-center pv-16 ph-24 rounded-16 border">Sindhi</span>
+                    <span class="text text-center pv-16 ph-24 rounded-16 border">Konkani</span>
+                    <span class="text text-center pv-16 ph-24 rounded-16 border">Manipuri</span>
+                    <span class="text text-center pv-16 ph-24 rounded-16 border">Nepali</span>
+                    <span class="text text-center pv-16 ph-24 rounded-16 border">Bodo</span>
+                    <span class="text text-center pv-16 ph-24 rounded-16 border">Dogri</span>
+                    <span class="text text-center pv-16 ph-24 rounded-16 border">Maithili</span>
+                    <span class="text text-center pv-16 ph-24 rounded-16 border">Santhali</span>
+                </div>
+            </section>
+        </section>
+
+        <section class="smart" id="smart">
+            <section class="section p-48 column gap-32">
+                <div class="head grid gap-24 cols-auto-400">
+                    <h1 class="h1 fs-48">The Smartest Link in your Bio</h1>
+                    <p class="para fs-20">Anyone can chat with your agent with just a link from your bio.</p>
+                </div>
+
+                <div class="body grid cols-auto-320 gap-16">
+                    <div class="agent-example container rounded-16 fx-shadow"></div>
+                    <div class="agent-example container rounded-16 fx-shadow"></div>
+                    <div class="agent-example container rounded-16 fx-shadow"></div>
+                </div>
+            </section>
+        </section>
+
+        <section class="config dark-theme" id="config">
+            <section class="section p-48 column gap-32">
+                <div class="head column gap-4">
+                    <span class="mini uppercase text-muted">Business Config</span>
+                    <h1 class="h1 fs-48">Clean Data, More Accuracy</h1>
+                    <p class="para">Information about your business we receive from you</p>
+                </div>
+
+                <div class="body grid cols-auto-320 gap-16">
+                    <div class="info-card column gap-12 p-16">
+                        <p class="para fs-20">Business Information</p>
+                        <p class="para">Your business information should include your appointment hours, 
+                            return policy, and other necessary information.</p>
+                    </div>
+                    
+                    <div class="info-card column gap-12 p-16">
+                        <p class="para fs-20">Products & Services</p>
+                        <p class="para">Cleo needs to know about all of your products/services so that she can talk
+                            to clients about these things.
+                        </p>
+                    </div>
+                    
+                    <div class="info-card column gap-12 p-16">
+                        <p class="para fs-20">Information URL</p>
+                        <p class="para">Cleo needs an information URL, which is pretty easy to get, just a Google Form
+                            pre-fill link so that it can notify you at your email.
+                        </p>
+                    </div>
+                </div>
+            </section>
+        </section>
+
+        <section class="try dark-theme" id="try">
+            <section class="section p-48 column center text-center gap-24 h-full min-h-screen">
+                <span class="mini uppercase text-muted">Start out</span>
+                <h1 class="h1">Give it a Try.</h1>
+                <p class="para">Chat with Cleo and know if it's worth setting up in your business.</p>
+
+                <a href="https://cleo-ai.onrender.com/chat/coderadi-studio" class="link btn icon-fl animated-btn rounded-16 ph-24 pv-16" target="_blank">
+                    <span class="text">Try Out</span>
+                    <span class="symbol">arrow_outward</span>
+                </a>
+            </section>
+        </section>
     </main>
+
+    <footer class="footer dark-theme">
+        <section class="section p-20 column center text-center gap-12">
+            <hr class="divider w-full">
+            <p class="para">Developer by <a href="https://coderadi.in" class="ulink">coderadi</a> in India</p>
+            <p class="para">
+                <a href="https://www.instagram.com/agent.cleo" class="link">IG</a>
+                <span class="text">&bull;</span>
+                <a href="https://cleo-ai.onrender.com/chat/coderadi-studio" class="link">TRY</a>
+            </p>
+        </section>
+    </footer>
 
     <script src="https://unpkg.com/typed.js@3.0.0/dist/typed.umd.js"></script>
     <script src="scripts/click.js"></script>
+    <script src="scripts/typed.js"></script>
+    <script src="scripts/observer.js"></script>
     <script src="scripts/index.js"></script>
 </body>
 </html>

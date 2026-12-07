@@ -3,7 +3,7 @@
 // ==================================================
 
 // & ANIMATION FOR MAIN HEADING
-const typingAnimation = new Typed('#mainHeading', {
+const typingAnimation = new Typed('#mainFeatures', {
     strings: ['Customer FAQ', 'Order placement', 'Appointment booking'],
     typeSpeed: 50,
     backSpeed: 20,
