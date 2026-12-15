@@ -3,7 +3,7 @@
 // ==================================================
 
 // ? ELEMENT REFERENCES
-const sections = document.querySelectorAll('.section:not(.unobserved)');
+const observables = document.querySelectorAll('.observable:not(.unobserved)');
 
 // & API OPTIONS
 const options = {
@@ -31,5 +31,5 @@ const observer = new IntersectionObserver((entries, observer) => {
 
 // & INITIAL DISPLAY SETTINGS
 document.addEventListener('DOMContentLoaded', () => {
-    sections.forEach(section => { observer.observe(section); });
+    observables.forEach(section => { observer.observe(section); });
 });

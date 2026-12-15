@@ -1,196 +1,225 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    
-    <link rel="shortcut icon" href="favicon.ico" type="image/x-icon">
-    <title>Cleo &bull; Support, Uninterrupted.</title>
 
-    <link rel="stylesheet" href="styles/_utility.css">
-    <link rel="stylesheet" href="styles/index.css">
+    <link rel="shortcut icon" href="favicon.ico" type="image/x-icon">
+    <title>Agent Cleo &bull; Services, Uninterrupted.</title>
+
+    <link rel="stylesheet" href="/styles/_utility.css">
+    <link rel="stylesheet" href="/styles/header.css">
+    <link rel="stylesheet" href="/styles/index.css">
 </head>
+
 <body>
-    <header class="header dark-theme">
-        <div class="page-progress"></div>
+    <header class="header">
+        <section class="section observable p-12 row h-sb fx-blur rounded-16">
+            <a href="#main" class="link row gap-12">
+                <img src="/assets/images/logo-big.webp" alt="Cleo/Logo" class="logo">
+                <span class="text">Cleo</span>
+            </a>
+
+            <a href="https://cleo-ai.onrender.com/chat/coderadi-studio" class="link btn ot ph-12 pv-8 rounded-16">
+                <span class="text">Start</span>
+            </a>
+        </section>
     </header>
 
     <main class="main" id="main">
-        <section class="hero dark-theme h-screen" id="hero">
-            <section class="section p-48 pv-auto column h-en gap-24">
-                <div class="head column gap-4">
-                    <p><span class="text uppercase fs-20" id="mainFeatures"></span></p>
-                    <span class="text uppercase">One link that</span>
-                    <h1 class="h1 fs-96 capitalize">Does it all</h1>
+        <section class="hero" id="hero">
+            <section class="section observable min-h-screen p-48 grid cols-auto-400 gap-24">
+                <div class="text-content column h-center gap-12">
+                    <h1 class="h1 fs-64">Services, <span class="fn-head italic text-colored">Uninterrupted</span>.</h1>
+                    <p class="para fs-20">An AI agent for your business that answers customer queries, books
+                        orders/appointments for them.</p>
+
+                    <div class="actions res-row gap-20">
+                        <a href="https://cleo-ai.onrender.com/chat/coderadi-studio"
+                            class="link btn animated-btn icon-fl ph-24 pv-16 rounded-16">
+                            <span class="text">Start for Free</span>
+                            <span class="symbol">arrow_outward</span>
+                        </a>
+
+                        <a href="#pricing" class="ulink">All plans</a>
+                    </div>
                 </div>
 
-                <div class="body res-row gap-12">
-                    <a href="#" class="link btn icon-fl animated-btn rounded-16 ph-24 pv-16">
-                        <span class="text">Start your Agent</span>
+                <div class="image-content mh-auto">
+                    <img src="/assets/images/hero-illustration.png" alt="Image/Illustration" class="img">
+                </div>
+            </section>
+        </section>
+
+        <section class="benchmarks dark-theme bg-main" id="benchmarks">
+            <section class="section min-h-screen h-center p-48 column gap-48">
+                <div class="head column gap-4">
+                    <span class="mini uppercase text-muted spacing-2 fw-500">benchmarks, it's fast</span>
+                    <h1 class="h1 fs-48 text-muted">Numbers never lie, promises sometimes do.</h1>
+                </div>
+
+                <div class="body grid w-full cols-auto-320 gap-16">
+                    <div class="benchmark observable column gap-12 bg-card p-16 rounded-16 border">
+                        <h1 class="h1 fs-64">~5s</h1>
+                        <p class="para">Delay in response, she replies fast.</p>
+                    </div>
+
+                    <div class="benchmark observable column gap-12 bg-card p-16 rounded-16 border">
+                        <h1 class="h1 fs-64">~0m</h1>
+                        <p class="para">Needed to explain features and answering questions.</p>
+                    </div>
+
+                    <div class="benchmark observable column gap-12 bg-card p-16 rounded-16 border">
+                        <h1 class="h1 fs-64">~24h</h1>
+                        <p class="para">Service hours, she works every time.</p>
+                    </div>
+                </div>
+            </section>
+        </section>
+
+        <section class="outcome" id="outcome">
+            <section class="section min-h-screen h-center p-48 column gap-32">
+                <div class="head column gap-4">
+                    <span class="mini uppercase text-muted spacing-2 fw-500">Planned outcome</span>
+                    <h1 class="h1 fs-48">It saves your time, and grows your business. Straight up.</h1>
+                </div>
+
+                <hr class="divider">
+
+                <div class="body grid cols-auto-320 gap-20">
+                    <div class="benefit observable column gap-8 p-16 rounded-16">
+                        <span class="text fn-head fs-20 fw-500">Lose less.</span>
+                        <p class="para">It won't let you lose more potential customers anymore, it replies everyone.</p>
+                    </div>
+
+                    <div class="benefit observable column gap-8 p-16 rounded-16">
+                        <span class="text fn-head fs-20 fw-500">Focus better.</span>
+                        <p class="para">It lets you focus on important tasks instead of answering same questions
+                            repeatedly.</p>
+                    </div>
+
+                    <div class="benefit observable column gap-8 p-16 rounded-16">
+                        <span class="text fn-head fs-20 fw-500">No fancy stuff.</span>
+                        <p class="para">It alone fulfills the need of a having a website for you, at a specific level.
+                        </p>
+                    </div>
+                </div>
+            </section>
+        </section>
+
+        <section class="pricing dark-theme" id="pricing">
+            <section class="section min-h-screen p-48 column h-center gap-32">
+                <div class="head column gap-4">
+                    <span class="mini uppercase text-muted spacing-2 fw-500">Pricing</span>
+                    <h1 class="h1 fs-48">Straight up pricing for Straight up project.</h1>
+                </div>
+
+                <div class="body res-row gap-16">
+                    <div class="plan column gap-12 p-16 rounded-16 bg-tertiary">
+                        <div class="top row h-sb">
+                            <span class="symbol">thumb_up</span>
+                            <span class="text tag ph-16 pv-12 rounded-full border">Great to start</span>
+                        </div>
+
+                        <div class="head column gap-4">
+                            <span class="text fn-head fs-20">Free</span>
+                            <span class="text text-muted">To test out Cleo.</span>
+                        </div>
+
+                        <span class="fs-32">₹0/m</span>
+
+                        <a href="https://cleo-ai.onrender.com/chat/coderadi-studio"
+                            class="link btn animated-btn icon-fl rounded-16 ph-24 pv-16 w-full">
+                            <span class="text">Start now</span>
+                            <span class="symbol">arrow_outward</span>
+                        </a>
+
+                        <div class="features p-12 rounded-12 column gap-12 bg-card">
+                            <span class="text">3 bookings/month.</span>
+                            <span class="text">Unlimited chat.</span>
+                        </div>
+                    </div>
+
+                    <div class="plan column gap-12 p-16 rounded-16 bg-tertiary">
+                        <div class="top row h-sb">
+                            <span class="symbol">bolt</span>
+                            <span class="text tag ph-16 pv-12 rounded-full border">Implementation</span>
+                        </div>
+
+                        <div class="head column gap-4">
+                            <span class="text fn-head fs-20">Paid</span>
+                            <span class="text text-muted">To truly integrate Cleo.</span>
+                        </div>
+
+                        <span class="fs-32">₹699/m</span>
+
+                        <a href="https://cleo-ai.onrender.com/chat/coderadi-studio"
+                            class="link btn animated-btn icon-fl rounded-16 ph-24 pv-16 w-full">
+                            <span class="text">Contact sales</span>
+                            <span class="symbol">bolt</span>
+                        </a>
+
+                        <div class="features p-12 rounded-12 column gap-12 bg-card">
+                            <span class="text">Unlimited bookings.</span>
+                            <span class="text">Unlimited chat.</span>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </section>
+
+        <section class="build" id="build">
+            <section class="section p-48 min-h-screen column center text-center gap-24">
+                    <h1 class="h1">Build your agent live.</h1>
+                    <p class="para">Talk to cleo, experience the agent and setup yours at the same time.</p>
+
+                    <a href="https://cleo-ai.onrender.com/chat/coderadi-studio" class="link btn animated-btn icon-fl rounded-16 ph-24 pv-16">
+                        <span class="text">Talk Now</span>
                         <span class="symbol">arrow_outward</span>
                     </a>
-                    
-                    <a href="#try" class="link btn icon-ot animated-btn rounded-16 ph-24 pv-16">
-                        <span class="text">Try Out</span>
-                        <span class="symbol">keyboard_arrow_down</span>
-                    </a>
                 </div>
-            </section>
-        </section>
-
-        <section class="flow h-screen" id="flow">
-            <section class="section unobserved p-48">
-                <div class="section-content p-16 rounded-16 bg-card column h-en h-full">
-                    <div class="image-container"></div>
-                    <div class="phase-container mh-auto row h-center gap-32">
-                        <button class="btn no-click fl p-12 rounded-16 currentStage">1</button>
-                        <button class="btn no-click fl p-12 rounded-16">2</button>
-                        <button class="btn no-click fl p-12 rounded-16">3</button>
-                        <button class="btn no-click fl p-12 rounded-16">4</button>
-                    </div>
-                </div>
-            </section>
-        </section>
-
-        <section class="transformation h-screen bg-main" id="transformation">
-            <section class="section p-48">
-                <div class="section section-content h-full p-48 rounded-16 grid rows-2 fx-shadow">
-                    <div class="stage stage-before column gap-12 dark-theme">
-                        <span class="mini uppercase text-muted fw-500">Before</span>
-                        <h1 class="h1">Manual Handling</h1>
-
-                        <div class="res-row gap-12">
-                            <span class="text pv-12 ph-16 fl rounded-16">Low responsiveness</span>
-                            <span class="text pv-12 ph-16 fl rounded-16">Time consumption</span>
-                            <span class="text pv-12 ph-16 fl rounded-16">Low customer satisfaction</span>
-                        </div>
-                    </div>
-                    
-                    <div class="stage stage-after column h-en gap-12 text-right">
-                        <span class="mini uppercase text-muted fw-500">After</span>
-                        <h1 class="h1">Automatic Booking</h1>
-
-                        <div class="res-row h-en gap-12">
-                            <span class="text pv-12 ph-16 fl rounded-16">High responsiveness</span>
-                            <span class="text pv-12 ph-16 fl rounded-16">0 Time consumption</span>
-                            <span class="text pv-12 ph-16 fl rounded-16">High customer satisfaction</span>
-                        </div>
-                    </div>
-                </div>
-            </section>
-        </section>
-
-        <section class="language dark-theme" id="language">
-            <section class="section p-48 column gap-32 v-center">
-                <div class="head column center gap-4 text-center">
-                    <h1 class="h1">Conversation, Uninterrupted.</h1>
-                    <p class="para">Cleo supports all 22 official languages of India.</p>
-                </div>
-
-                <div class="body grid gap-16 w-full">
-                    <span class="text text-center pv-16 ph-24 rounded-16 border">Assamese</span>
-                    <span class="text text-center pv-16 ph-24 rounded-16 border">Bengali</span>
-                    <span class="text text-center pv-16 ph-24 rounded-16 border">Gujarati</span>
-                    <span class="text text-center pv-16 ph-24 rounded-16 border">Hindi</span>
-                    <span class="text text-center pv-16 ph-24 rounded-16 border">Kannada</span>
-                    <span class="text text-center pv-16 ph-24 rounded-16 border">Kashmiri</span>
-                    <span class="text text-center pv-16 ph-24 rounded-16 border">Malayalam</span>
-                    <span class="text text-center pv-16 ph-24 rounded-16 border">Marathi</span>
-                    <span class="text text-center pv-16 ph-24 rounded-16 border">Odia</span>
-                    <span class="text text-center pv-16 ph-24 rounded-16 border">Punjabi</span>
-                    <span class="text text-center pv-16 ph-24 rounded-16 border">Sanskrit</span>
-                    <span class="text text-center pv-16 ph-24 rounded-16 border">Tamil</span>
-                    <span class="text text-center pv-16 ph-24 rounded-16 border">Telugu</span>
-                    <span class="text text-center pv-16 ph-24 rounded-16 border">Urdu</span>
-                    <span class="text text-center pv-16 ph-24 rounded-16 border">Sindhi</span>
-                    <span class="text text-center pv-16 ph-24 rounded-16 border">Konkani</span>
-                    <span class="text text-center pv-16 ph-24 rounded-16 border">Manipuri</span>
-                    <span class="text text-center pv-16 ph-24 rounded-16 border">Nepali</span>
-                    <span class="text text-center pv-16 ph-24 rounded-16 border">Bodo</span>
-                    <span class="text text-center pv-16 ph-24 rounded-16 border">Dogri</span>
-                    <span class="text text-center pv-16 ph-24 rounded-16 border">Maithili</span>
-                    <span class="text text-center pv-16 ph-24 rounded-16 border">Santhali</span>
-                </div>
-            </section>
-        </section>
-
-        <section class="smart" id="smart">
-            <section class="section p-48 column gap-32">
-                <div class="head grid gap-24 cols-auto-400">
-                    <h1 class="h1 fs-48">The Smartest Link in your Bio</h1>
-                    <p class="para fs-20">Anyone can chat with your agent with just a link from your bio.</p>
-                </div>
-
-                <div class="body grid cols-auto-320 gap-16">
-                    <div class="agent-example container rounded-16 fx-shadow"></div>
-                    <div class="agent-example container rounded-16 fx-shadow"></div>
-                    <div class="agent-example container rounded-16 fx-shadow"></div>
-                </div>
-            </section>
-        </section>
-
-        <section class="config dark-theme" id="config">
-            <section class="section p-48 column gap-32">
-                <div class="head column gap-4">
-                    <span class="mini uppercase text-muted">Business Config</span>
-                    <h1 class="h1 fs-48">Clean Data, More Accuracy</h1>
-                    <p class="para">Information about your business we receive from you</p>
-                </div>
-
-                <div class="body grid cols-auto-320 gap-16">
-                    <div class="info-card column gap-12 p-16">
-                        <p class="para fs-20">Business Information</p>
-                        <p class="para">Your business information should include your appointment hours, 
-                            return policy, and other necessary information.</p>
-                    </div>
-                    
-                    <div class="info-card column gap-12 p-16">
-                        <p class="para fs-20">Products & Services</p>
-                        <p class="para">Cleo needs to know about all of your products/services so that she can talk
-                            to clients about these things.
-                        </p>
-                    </div>
-                    
-                    <div class="info-card column gap-12 p-16">
-                        <p class="para fs-20">Information URL</p>
-                        <p class="para">Cleo needs an information URL, which is pretty easy to get, just a Google Form
-                            pre-fill link so that it can notify you at your email.
-                        </p>
-                    </div>
-                </div>
-            </section>
-        </section>
-
-        <section class="try dark-theme" id="try">
-            <section class="section p-48 column center text-center gap-24 h-full min-h-screen">
-                <span class="mini uppercase text-muted">Start out</span>
-                <h1 class="h1">Give it a Try.</h1>
-                <p class="para">Chat with Cleo and know if it's worth setting up in your business.</p>
-
-                <a href="https://cleo-ai.onrender.com/chat/coderadi-studio" class="link btn icon-fl animated-btn rounded-16 ph-24 pv-16" target="_blank">
-                    <span class="text">Try Out</span>
-                    <span class="symbol">arrow_outward</span>
-                </a>
             </section>
         </section>
     </main>
 
     <footer class="footer dark-theme">
-        <section class="section p-20 column center text-center gap-12">
-            <hr class="divider w-full">
-            <p class="para">Developer by <a href="https://coderadi.in" class="ulink">coderadi</a> in India</p>
-            <p class="para">
-                <a href="https://www.instagram.com/agent.cleo" class="link">IG</a>
+        <section class="section p-20 column gap-12">
+            <div class="tagline flex h-sb fs-20">
+                <p class="para">S</p>
+                <p class="para">E</p>
+                <p class="para">R</p>
+                <p class="para">V</p>
+                <p class="para">I</p>
+                <p class="para">C</p>
+                <p class="para">E</p>
+                <p class="para">S</p>
+                <p class="para">,</p>
+                <p class="para">U</p>
+                <p class="para">N</p>
+                <p class="para">I</p>
+                <p class="para">N</p>
+                <p class="para">T</p>
+                <p class="para">E</p>
+                <p class="para">R</p>
+                <p class="para">R</p>
+                <p class="para">U</p>
+                <p class="para">P</p>
+                <p class="para">T</p>
+                <p class="para">E</p>
+                <p class="para">D</p>
+                <p class="para">.</p>
+            </div>
+
+            <div class="row gap-12">
+                <a href="https://www.instagram.com/agent.cleo" class="link">Instagram</a>
                 <span class="text">&bull;</span>
-                <a href="https://cleo-ai.onrender.com/chat/coderadi-studio" class="link">TRY</a>
-            </p>
+                <a href="https://cleo-ai.onrender.com/chat/coderadi-studio" class="link">Start</a>
+            </div>
         </section>
     </footer>
 
-    <script src="https://unpkg.com/typed.js@3.0.0/dist/typed.umd.js"></script>
-    <script src="scripts/click.js"></script>
-    <script src="scripts/typed.js"></script>
-    <script src="scripts/observer.js"></script>
-    <script src="scripts/index.js"></script>
+    <script src="/scripts/observer.js"></script>
 </body>
+
 </html>

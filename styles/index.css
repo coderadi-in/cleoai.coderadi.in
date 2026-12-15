@@ -1,43 +1,10 @@
 /* ================================================== */
-/* KEYFRAMES */
+/* BASIC */
 /* ================================================== */
 
-@keyframes riseUp {
-    from { transform: rotateX(40deg); }
-    to { transform: rotateX(0deg); }
-}
-
-@keyframes growBar {
-    from { transform: scaleX(0); }
-    to { transform: scaleX(1); }
-}
-
-/* ================================================== */
-/* ! TEMPORARY */
-/* ================================================== */
-
-.section {
-    animation: fadeIn;
-    animation-timeline: view();
-    animation-range: entry 20% cover 80%;
-}
-
-/* ================================================== */
-/* PROGRESS */
-/* ================================================== */
-
-.page-progress {
-    position: fixed;
-    z-index: 99;
-    top: 0;
-    left: 0;
-    right: 0;
-    height: 4px;
-    background: linear-gradient(45deg, var(--color-text-main), var(--color-state-green) 30%);
-    transform-origin: left;
-    animation: growBar;
-    animation-timing-function: cubic-bezier(0.7,0.1,0.5,0.9);
-    animation-timeline: scroll();
+.head .h1 {
+    max-width: 768px;
+    text-wrap: balance;
 }
 
 /* ================================================== */
@@ -45,67 +12,104 @@
 /* ================================================== */
 
 .hero {
-    background-image: url('../assets/images/hero-desk.png');
-    background-size: cover;
-    background-position: bottom center;
+    background: radial-gradient(
+        circle at top,
+        #12664F8A 0%,
+        #00000000 50%
+    );
+}
+
+.hero .section { padding-top: 96px !important; }
+.hero .section.active .img {
+    transform: translate(0) rotateZ(0);
+}
+
+.hero .img {
+    max-height: calc(100vh - 144px);
+    filter: drop-shadow(0 0 20px var(--color-text-main));
+    transform: translate(20%, 10%) rotateZ(15deg);
+    transition: transform 1.25s linear(0, 0.0114, 0.0426, 0.0896, 0.1485, 0.216, 0.2891, 0.3652, 0.4422, 0.5182, 0.5916, 0.6614, 0.7265, 0.7864, 0.8406, 0.889, 0.9314, 0.968, 0.999, 1.0246, 1.0453, 1.0614, 1.0733, 1.0816, 1.0866, 1.0888, 1.0887, 1.0867, 1.0831, 1.0783, 1.0726, 1.0662, 1.0596, 1.0527, 1.0459, 1.0392, 1.0329, 1.0269, 1.0213, 1.0163, 1.0117, 1.0077, 1.0042, 1.0013, 0.9988, 0.9967, 0.9951, 0.9939, 0.993, 0.9925, 0.9921, 0.9921, 0.9922, 0.9924, 0.9928, 0.9933, 0.9938, 0.9944, 0.995, 0.9956, 0.9962, 0.9968, 0.9974, 0.9979, 0.9984, 0.9988, 0.9992, 0.9995, 0.9998, 1, 1.0002, 1.0004, 1.0005, 1.0006, 1.0007, 1.0007, 1.0007, 1.0007, 1.0007, 1.0007, 1.0006, 1.0006, 1.0005, 1.0005, 1.0004, 1.0004, 1.0003, 1.0003, 1.0002, 1.0002, 1.0001, 1.0001, 1.0001, 1, 1, 1, 1, 1, 1, 0.9999, 1);
 }
 
 /* ================================================== */
-/* FLOW */
+/* BENCHMARKS */
 /* ================================================== */
 
-.flow .section-content {
-    animation: riseUp linear both;
-    animation-timeline: view();
-    animation-range: entry 20% cover 80%;
+.benchmarks .body {
+    max-width: 968px;
+    grid-template-columns: repeat(auto-fit, minmax(min(240px, 100%), 1fr));
 }
 
-.flow .phase-container {
-    position: relative;
-    z-index: 0;
+.benchmarks .benchmark {
+    transform: translateY(24px);
+    opacity: 0;
+    transition: transform 1.25s linear(0, 0.0114, 0.0426, 0.0896, 0.1485, 0.216, 0.2891, 0.3652, 0.4422, 0.5182, 0.5916, 0.6614, 0.7265, 0.7864, 0.8406, 0.889, 0.9314, 0.968, 0.999, 1.0246, 1.0453, 1.0614, 1.0733, 1.0816, 1.0866, 1.0888, 1.0887, 1.0867, 1.0831, 1.0783, 1.0726, 1.0662, 1.0596, 1.0527, 1.0459, 1.0392, 1.0329, 1.0269, 1.0213, 1.0163, 1.0117, 1.0077, 1.0042, 1.0013, 0.9988, 0.9967, 0.9951, 0.9939, 0.993, 0.9925, 0.9921, 0.9921, 0.9922, 0.9924, 0.9928, 0.9933, 0.9938, 0.9944, 0.995, 0.9956, 0.9962, 0.9968, 0.9974, 0.9979, 0.9984, 0.9988, 0.9992, 0.9995, 0.9998, 1, 1.0002, 1.0004, 1.0005, 1.0006, 1.0007, 1.0007, 1.0007, 1.0007, 1.0007, 1.0007, 1.0006, 1.0006, 1.0005, 1.0005, 1.0004, 1.0004, 1.0003, 1.0003, 1.0002, 1.0002, 1.0001, 1.0001, 1.0001, 1, 1, 1, 1, 1, 1, 0.9999, 1), opacity 0.3s;
 }
 
-.flow .phase-container::before {
-    content: '';
-    position: absolute;
-    width: 100%;
-    height: 2px;
-    background-color: var(--color-accent-main);
-    z-index: -1;
-}
-
-.flow .phase-container .btn {
-    width: 40px;
-    transition: transform 1s linear(0, 0.015 1%, 0.115 3%, 0.959 13%, 1.096 16%, 1.156 19%, 1.163 21%, 1.151 23%, 1.013 33%, 0.988 36%, 0.976 39%, 0.975 43%, 1.004 60%, 1);
-}
-
-.flow .phase-container .btn.currentStage { transform: scale(1.2); }
-
-/* ================================================== */
-/* TRANSFORMATION */
-/* ================================================== */
-
-.transformation .section-content { background: linear-gradient(-15deg, #EAECF2 50%, #101119 50%); }
-.transformation .stage { background-color: transparent !important; }
-
-/* ================================================== */
-/* LANGUAGE */
-/* ================================================== */
-
-.language .body {
-    max-width: 768px;
-    grid-template-columns: repeat(auto-fit, minmax(min(200px, 100%), 1fr));
+.benchmarks .benchmark.active {
+    transform: translateY(0);
+    opacity: 1;
 }
 
 /* ================================================== */
-/* SMART */
+/* OUTCOME */
 /* ================================================== */
 
-.smart .head * { max-width: 400px; }
-.smart .body .agent-example { aspect-ratio: 1; }
+.outcome {
+    background: 
+        radial-gradient(
+            circle at 10% 0,
+            #12664F8A 0%,
+            #00000000 50%
+        ),
+        radial-gradient(
+            circle at 100% 90%,
+            #12665057 0%,
+            #00000000 30%
+        );
+}
+
+.outcome .divider { width: min(568px, 70vw); }
+
+.outcome .benefit {
+    box-shadow: 0 0 6px -4px var(--color-border);
+    transform: translateY(24px);
+    opacity: 0;
+    transition: transform 1.25s linear(0, 0.0114, 0.0426, 0.0896, 0.1485, 0.216, 0.2891, 0.3652, 0.4422, 0.5182, 0.5916, 0.6614, 0.7265, 0.7864, 0.8406, 0.889, 0.9314, 0.968, 0.999, 1.0246, 1.0453, 1.0614, 1.0733, 1.0816, 1.0866, 1.0888, 1.0887, 1.0867, 1.0831, 1.0783, 1.0726, 1.0662, 1.0596, 1.0527, 1.0459, 1.0392, 1.0329, 1.0269, 1.0213, 1.0163, 1.0117, 1.0077, 1.0042, 1.0013, 0.9988, 0.9967, 0.9951, 0.9939, 0.993, 0.9925, 0.9921, 0.9921, 0.9922, 0.9924, 0.9928, 0.9933, 0.9938, 0.9944, 0.995, 0.9956, 0.9962, 0.9968, 0.9974, 0.9979, 0.9984, 0.9988, 0.9992, 0.9995, 0.9998, 1, 1.0002, 1.0004, 1.0005, 1.0006, 1.0007, 1.0007, 1.0007, 1.0007, 1.0007, 1.0007, 1.0006, 1.0006, 1.0005, 1.0005, 1.0004, 1.0004, 1.0003, 1.0003, 1.0002, 1.0002, 1.0001, 1.0001, 1.0001, 1, 1, 1, 1, 1, 1, 0.9999, 1), opacity 0.3s;
+}
+
+.outcome .benefit.active {
+    transform: translateY(0);
+    opacity: 1;
+}
 
 /* ================================================== */
-/* TRY */
+/* PRICING */
 /* ================================================== */
 
-.try .h1 { font-size: 15vw; }
+.pricing .plan .tag {
+    background-color: oklch(from var(--color-accent-main) calc(l + 0.15) c h / 0.1);
+    border-color: oklch(from var(--color-accent-main) l c h / 0.7);
+}
+
+.pricing .plan { width: min(100%, 320px); }
+
+/* ================================================== */
+/* BUILD */
+/* ================================================== */
+
+.build {
+    background:
+        radial-gradient(
+            circle at 20% 20%,
+            oklch(from var(--color-accent-main) l c h / 0.5) 0%,
+            transparent 50%
+        ),
+        radial-gradient(
+            circle at 80% 80%,
+            oklch(from var(--color-accent-main) l c h / 0.3) 0%,
+            transparent 30%
+        );
+}
+
+.build .h1 { font-size: max(8vw, 36px); }

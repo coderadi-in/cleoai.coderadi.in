@@ -119,17 +119,6 @@ html {
     margin: 0 auto;
 }
 
-.section:not(.unobserved) {
-    transform: translateY(24px);
-    opacity: 0;
-    transition: transform 0.6s ease-out, opacity 0.3s;
-}
-
-.section.active {
-    transform: translateY(0);
-    opacity: 1;
-}
-
 @media (max-width: 568px) {
     .section.p-48 { padding: 20px; }
 }
@@ -286,6 +275,7 @@ html {
 .lowercase { text-transform: lowercase !important; }
 .capitalize { text-transform: capitalize !important; }
 .normal-case { text-transform: none !important; }
+.italic { font-style: italic; }
 
 .fs-12 { font-size: 12px !important; }
 .fs-16 { font-size: 16px !important; }
@@ -305,27 +295,29 @@ html {
 
 .text-muted { color: var(--color-text-alt); }
 .text-normal { color: var(--color-text-main); }
+.text-colored { color: var(--color-accent-main); }
+.text-highlighted { color: #F0FFF0; }
 .spacing-2 { letter-spacing: 2px; }
 
 .fn-body { font-family: "Inter", sans-serif !important; }
-.fn-head { font-family: "Roboto Condensed", sans-serif !important; }
+.fn-head { font-family: "Plus Jakarta Sans", sans-serif !important; }
 
 .h1 {
-    font-family: "Roboto Condensed", sans-serif;
+    font-family: "Plus Jakarta Sans", sans-serif;
     font-weight: normal;
     font-size: 36px;
     letter-spacing: 2px;
 }
 
 .h2 {
-    font-family: "Roboto Condensed", sans-serif;
+    font-family: "Plus Jakarta Sans", sans-serif;
     font-weight: 400;
     font-size: 32px;
     letter-spacing: 2px;
 }
 
 .h3 {
-    font-family: "Roboto Condensed", sans-serif;
+    font-family: "Plus Jakarta Sans", sans-serif;
     font-weight: 400;
     font-size: 24px;
     letter-spacing: 1px;
@@ -337,6 +329,8 @@ html {
     letter-spacing: 1px;
     text-wrap: balance;
 }
+
+.para { max-width: 568px; }
 
 .mini {
     font-weight: 400;
@@ -452,7 +446,7 @@ textarea.input {
 
 .fl {
     background-color: var(--color-accent-main);
-    color: #F0FFF0;
+    color: #F0FFF0 !important;
     transition: background-color 0.3s, color 0.3s;
 }
 .fl:hover { background-color: var(--color-accent-alt); }
@@ -530,8 +524,7 @@ textarea.input {
 }
 
 .logo {
-    width: 48px;
-    height: 48px;
+    width: 32px;
     object-fit: cover;
     aspect-ratio: 1 / 1;
     border-radius: 8px;
